@@ -1,25 +1,24 @@
-### Hi, I'm Emre
+Hi, I'm Emre.
 
-I am a 24-year-old developer based in Turkey. My passion lies in combining two distinct fields: **International Trade & Logistics** and **Software Engineering**.
+I'm a 24-year-old student based in Turkey, currently studying International Trade & Logistics.
 
-I have set a concrete 4-year roadmap for myself. My goal is to become a Full Stack Engineer with specialized skills in **Rust** and **Web3**, backed by my academic background in Logistics. I am also actively learning English and German to reach a professional proficiency level.
+Over time, I realized that software engineering is the field where I want to build my future. What motivates me most is the idea of combining software development with logistics and systems thinking instead of treating them as separate worlds.
 
-Ultimately, I aim to become a globally competitive developer and relocate to **Germany** to build a sustainable career and life.
+Rust is a language I deliberately chose because of its strictness and focus on safety. It forces you to think carefully and does not allow sloppy solutions, which matches the way I prefer to learn. My long-term goal is to make Rust my main language and use it in larger, more serious projects.
 
-**Current Focus**
-- Building a strong foundation in **Front-end Development** (HTML, CSS, JavaScript).
-- Starting my journey in **Rust** and Systems Programming.
+I learn best by building things. Copy-pasting tutorials or reproducing the same code line by line does not work for me. I prefer experimenting, making mistakes, and understanding why something fails before fixing it.
 
----
-
-### Technical Stack
-
-**Languages**
-HTML • CSS • JavaScript • Rust (Learning)
-
-**Tools & Platforms**
-Git • GitHub • VS Code
+Alongside programming, I am actively improving my English and learning German. My long-term goal is to relocate to Germany and build a sustainable career there.
 
 ---
 
-![Emre's GitHub stats](https://github-readme-stats.vercel.app/api?username=emreesimdev&show_icons=true&theme=graywhite&hide_border=true)
+Current focus:
+- Learning front-end fundamentals (HTML, CSS, JavaScript)
+- Learning Rust and system-level programming through hands-on projects
+
+---
+
+Tools & technologies:
+- HTML, CSS, JavaScript (learning)
+- Rust (learning)
+- Git, GitHub, VS Code
